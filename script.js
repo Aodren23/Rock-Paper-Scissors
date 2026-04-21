@@ -1,3 +1,6 @@
+humanScore = 0;
+computerScore = 0;
+
 function getComputerChoice() {
   let cc;
   let comp = Math.random();
@@ -12,3 +15,9 @@ function getComputerChoice() {
   return cc;
 }
 console.log(getComputerChoice());
+
+function getHumanChoice() {
+  let hc = prompt("Please, enter your choice");
+  return hc;
+}
+console.log(getHumanChoice());
